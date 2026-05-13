@@ -10,16 +10,6 @@
 
 The platform is calibrated for **South Asian / Sri Lankan** demographic contexts, with bias-correction layers applied to standard pre-trained models to improve accuracy for underrepresented feature distributions.
 
----
-
-## Modules
-
-| Module | Status | Stack |
-|---|---|---|
-| [Age & Gender Detection](#-age--gender-detection) | ✅ Active | Next.js, face-api.js, TailwindCSS |
-| [Cross-Cultural Emotion Detection](#-cross-cultural-emotion-detection) | 🔧 In Development | — |
-| [Deep Fake Identification](#-deep-fake-identification) | 🔧 In Development | — |
-| [Skin Tone & Clearness Identification](#-skin-tone--clearness-identification) | 🔧 In Development | — |
 
 ---
 
